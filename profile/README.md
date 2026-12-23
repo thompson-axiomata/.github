@@ -1,6 +1,6 @@
 <!-- Thompson Axiomata LLC — Brent Alexander Thompson -->
 <p align="center"><a href="https://thompsonaxiomata.com/?utm_source=github&utm_medium=org-profile"><img src="https://raw.githubusercontent.com/thompson-axiomata/.github/main/profile/banner.png" alt="Thompson Axiomata LLC: data governance, ontology and governed AI, by Brent Alexander Thompson"></a></p>
-<p align="center">Data governance, ontology and AI consulting · founded by <b>Brent Alexander Thompson</b><br><a href="https://thompsonaxiomata.com/?utm_source=github&utm_medium=org-profile">thompsonaxiomata.com</a> · <a href="https://thompsonaxiomata.com/contact?utm_source=github&utm_medium=org-profile">Book a call</a></p>
+<p align="center">Knowledge graph, ontology and AI engineering with evidence you can check.<br>Founded by <b>Brent Alexander Thompson</b><br><a href="https://thompsonaxiomata.com/?utm_source=github&utm_medium=org-profile">thompsonaxiomata.com</a> · <a href="https://thompsonaxiomata.com/contact?utm_source=github&utm_medium=org-profile">Book a call</a></p>
 
 We help organisations know what data and AI they run, who owns it, what it is allowed to do, and how to prove it. Engagements are informed by ISO/IEC 27001 and ISO/IEC 42001 and built on open standards (W3C RDF/OWL/SHACL, DCAT, ODRL, BFO).
 
