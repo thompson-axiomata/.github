@@ -24,6 +24,10 @@ Small, complete, MIT-licensed examples of our client work. Each runs in about a 
 | [ai-use-register](https://github.com/thompson-axiomata/ai-use-register) | AI system register with risk tiers and ISO/IEC 42001 control gaps |
 | [licensing-metadata-kit](https://github.com/thompson-axiomata/licensing-metadata-kit) | DCAT + ODRL dataset cards with license conflict checks |
 
+## Ontology maps and kits
+
+We keep study guides for more than 40 public ontologies, with architecture maps and code to load them. Start with [BFO](https://github.com/thompson-axiomata/BFO-2020), [Common Core](https://github.com/thompson-axiomata/CommonCoreOntologies), [Brick](https://github.com/thompson-axiomata/Brick), [QUDT](https://github.com/thompson-axiomata/qudt-public-repo) or [Schema.org](https://github.com/thompson-axiomata/schemaorg), or browse them all in the [Ontology Atlas](https://thompsonaxiomata.com/atlas/?utm_source=github&utm_medium=org-profile). Each ontology belongs to its publisher.
+
 ## Work with us
 
 Every starter above is a slice of a client engagement. If you want the full version for your organisation, talk to Brent.
