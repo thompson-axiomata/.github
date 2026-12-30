@@ -4,10 +4,6 @@
 
 We help organisations know what data and AI they run, who owns it, what it is allowed to do, and how to prove it. Engagements are informed by ISO/IEC 27001 and ISO/IEC 42001 and built on open standards (W3C RDF/OWL/SHACL, DCAT, ODRL, BFO).
 
-## Projects
-
-**[RootViewer](https://rootviewer.com/)** shows garden plants growing in 3D, above and below the ground. Each size is marked as measured, published or estimated. RootViewer is a Thompson Axiomata project, owned by Brent Thompson.
-
 ## Starter projects
 
 Small, complete, MIT-licensed examples of our client work. Each runs in about a minute with [uv](https://docs.astral.sh/uv/) and shows its output at the top of its README.
